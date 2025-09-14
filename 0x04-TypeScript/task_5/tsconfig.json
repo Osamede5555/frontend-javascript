@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es5",                         
+    "module": "es6",                        
+    "strict": true,                         
+    "esModuleInterop": true,                
+    "skipLibCheck": true,                   
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",                     
+    "rootDir": "./js",                      
+    "moduleResolution": "node",             
+    "resolveJsonModule": true,              
+    "sourceMap": true                       
+  },
+  "include": ["js/**/*.ts"],
+  "exclude": ["node_modules"]
+}
